@@ -1,0 +1,7 @@
+.DS_Store
+*.py
+node_modules/
+_*.cjs
+_*.mjs
+_*.js
+*.log
