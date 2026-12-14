@@ -1,0 +1,14 @@
+{
+  "name": "SYN7XX · Tales from the Terminal",
+  "short_name": "SYN7XX",
+  "description": "A haunted house with a URL — polyglot developer, horror, games, hacker culture.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0705",
+  "theme_color": "#0a0705",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
