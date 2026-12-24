@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-23T11:28:54.236Z",
+  "updated": "2026-12-24T11:28:59.431Z",
   "repos": [
     {
       "name": "omarchy-russian-orders",
-      "description": "Omarchy bar widget tracking Ozon, Wildberries and Avito orders",
+      "description": "Omarchy bar widget tracking Ozon, Wildberries, Yandex Market and Avito orders",
       "language": "JavaScript",
       "html_url": "https://github.com/syn7xx/omarchy-russian-orders",
       "stargazers_count": 0,
